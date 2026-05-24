@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: GlowGuide
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hello_word
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update # 第一次執行會自動幫你建立 tables
+    show-sql: true     # 在 Console 顯示 SQL，方便除錯
+
+googleCloudApi:
+  key: AIzaSyADqf9faAvwAV-E2GLoghX7OkUdmMnjdo8
+  api: https://vision.googleapis.com/v1/images:annotate?key=
+
